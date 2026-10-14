@@ -1,0 +1,3 @@
+id;type;model;manufacturer;capacity;maxSpeed;weight;releaseDate;price;extra
+43ффвф2;Seated;61-4450;ТВЗ;68;120;48.0;20219-07-22;2100000.0;true
+4ййвывфсс;Seated;61-4450;ТВЗ;68;120;48.0;2019-07-22;2100000.0;true

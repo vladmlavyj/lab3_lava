@@ -1,0 +1,4 @@
+id;type;model;manufacturer;capacity;maxSpeed;weight;releaseDate;price;extra
+2;Platzkart;Platzkart;err;33232;232223;2.3232323335555E13;2222-11-11;1211111.0;1111
+3;SV;61-4174;ТВЗ;18;160;60.0;2021-03-10;7800000.0;true
+123;Platzkart;1-445;err;48;3232;1221.0;2000-11-11;23232.0;233
